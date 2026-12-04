@@ -3,7 +3,8 @@
 
 Surface-Bedrock Profile (Z(x)): Type 1 
 
-Lateral Valley Profile (Y) : 
+Lateral Valley Profile (Y) :    
+
                              a (U-Valley (Parabolic))
 
                              b ( V-valley (Linear))
